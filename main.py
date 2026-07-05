@@ -14,7 +14,7 @@
     python main.py
 """
 
-import sys
+import sys 
 import time
 
 from totp_core import (
